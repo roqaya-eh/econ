@@ -13,3 +13,4 @@ git commit -m "Ajout configuration SonarCloud et workflow GitHub Actions"
 git push origin feature/ajout-fonction
 ```
 Ensuite, ouvrez une **Pull Request** vers `main` sur GitHub et vérifiez l'onglet **Checks** ainsi que le rapport **SonarCloud**.
+Test PR for SonarCloud
